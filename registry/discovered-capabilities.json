@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-22T05:43:35.628167+00:00",
+  "generated_at": "2026-11-29T06:15:10.487261+00:00",
   "docs_pages_scanned": 9,
   "confirmed_count": 8,
   "new_count": 3,
@@ -46,6 +46,12 @@
   ],
   "recent_changelog_entries": [
     {
+      "heading": "v2.1.332"
+    },
+    {
+      "heading": "v2.1.331"
+    },
+    {
       "heading": "v2.1.330"
     },
     {
@@ -68,12 +74,6 @@
     },
     {
       "heading": "v2.1.322"
-    },
-    {
-      "heading": "v2.1.321"
-    },
-    {
-      "heading": "v2.1.319"
     }
   ]
 }
