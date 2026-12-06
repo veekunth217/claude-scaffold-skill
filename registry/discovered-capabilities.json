@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T06:15:10.487261+00:00",
+  "generated_at": "2026-12-06T06:27:22.577322+00:00",
   "docs_pages_scanned": 9,
-  "confirmed_count": 8,
+  "confirmed_count": 9,
   "new_count": 3,
   "new_capabilities": [
     {
@@ -46,6 +46,21 @@
   ],
   "recent_changelog_entries": [
     {
+      "heading": "v2.1.337"
+    },
+    {
+      "heading": "v2.1.336"
+    },
+    {
+      "heading": "v2.1.335"
+    },
+    {
+      "heading": "v2.1.334"
+    },
+    {
+      "heading": "v2.1.333"
+    },
+    {
       "heading": "v2.1.332"
     },
     {
@@ -59,21 +74,6 @@
     },
     {
       "heading": "v2.1.328"
-    },
-    {
-      "heading": "v2.1.327"
-    },
-    {
-      "heading": "v2.1.326"
-    },
-    {
-      "heading": "v2.1.325"
-    },
-    {
-      "heading": "v2.1.323"
-    },
-    {
-      "heading": "v2.1.322"
     }
   ]
 }
